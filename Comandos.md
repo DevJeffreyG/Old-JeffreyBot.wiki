@@ -18,7 +18,7 @@ Este comando te enviará a esta página ;))))
 # Info
 Te dará la versión actual de JeffreyBot.
 
-> Miscelánea.
+***
 
 # Llego
 Este comando le informará a los demás que te has conectado.
