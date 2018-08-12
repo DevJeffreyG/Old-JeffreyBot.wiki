@@ -5,7 +5,8 @@
 ## Miscelánea.
 3. [Llego](#llego)
 
-> Soporte.
+
+***
 
 # Ayuda
 Este comando te enviará a esta página ;))))
