@@ -4,4 +4,20 @@
 > Todos los comandos empiezan por "j!" para que funcionen.
 
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+s
+
 # ayuda
