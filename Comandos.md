@@ -5,7 +5,10 @@
 ## Miscelánea.
 3. [Llego](#llego)
 4. [Pregunta](#pregunta)
-
+5. [Novedades](#novedades)
+6. [Momo](#momo)
+7. [Links](#links)
+8. [Encuesta](#encuesta)
 
 ***
 
