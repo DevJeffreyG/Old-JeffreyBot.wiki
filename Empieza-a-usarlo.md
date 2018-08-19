@@ -7,4 +7,5 @@ Si el servidor no aparece en la lista asegúrate de que estés [logeado](https:/
 
 ## 🚢 Permisos para JB
 Para que JB trabaje correctamente debe tener el permiso de Administrador en el servidor, y esto sumado a que el rol esté por encima de los demás roles.
+
 ![RolesTop.gif](https://cdn.discordapp.com/attachments/464810032081666048/480873253250924555/jeffreybot1.gif)
