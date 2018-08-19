@@ -1,5 +1,5 @@
-# Bienvenido a JeffreyBot Wiki!
-## Acerca de JeffreyBot
+### Bienvenido a JeffreyBot Wiki!
+## ℹ Acerca de JeffreyBot
 ## Empieza a usarlo
 ## Guía de moderadores
 ## Warns
