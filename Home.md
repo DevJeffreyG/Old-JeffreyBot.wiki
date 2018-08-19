@@ -1,4 +1,8 @@
-# ¡Bienvenido al wiki del bot!
-## Contenido
-* [bot.js](bot.js)
-* [Comandos](comandos)
+# Bienvenido a JeffreyBot Wiki!
+## Acerca de JeffreyBot
+## Empieza a usarlo
+## Guía de moderadores
+## Warns
+## Comandos
+## FAQ
+## Servidor de soporte
