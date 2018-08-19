@@ -1,4 +1,4 @@
-### Bienvenido a JeffreyBot Wiki!
+### ¡Bienvenido al Wiki de JeffreyBot!
 ## ℹ [Acerca de JeffreyBot](https://github.com/JeffreyRandom/JeffreyBot/wiki/Acerca-de-JeffreyBot)
 ## 🚢 [Empieza a usarlo](https://github.com/JeffreyRandom/JeffreyBot/wiki/Empieza-a-usarlo)
 ## 🛠 Guía de moderadores
