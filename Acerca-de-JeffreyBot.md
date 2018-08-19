@@ -21,3 +21,12 @@ Para finalizar, JB es un bot para moderar y mantener a los usuarios felices.
 
 * Perzonalización
   * Cambio del prefijo para comandos. *("j!" Predeterminado.)*
+
+## ℹ Historia de JB
+JB comenzó como un bot de prueba y de diversión con autorespuestas y reacciones a mensajes. Ahora se está acercando una actualización que revolucionará al bot, con moderación y dinero. Se conservará la esencia de las autorespuestas.
+
+## ℹ Acerca del desarrollador
+Creo que ese soy yo, Jeffrey#8557 (437668432604037142), lo único que he hecho en Discord ha sido crear este bot, soy un niño que me apasiona la programación, he hecho juegos que no están *aún* disponibles a público que he hecho en el bloc de notas. Y no tengo mucho más que decir, este bot ha sido uno de mis mayores logros.
+
+## ℹ Testimonios
+Nadie ha dicho nada...
