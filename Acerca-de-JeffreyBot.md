@@ -1,0 +1,2 @@
+## ℹ Propósito
+JeffreyBot; me voy a referir a el como "**JB**" _no piensen que me refiero a Justin Bieber que no tiene nada que ver con este bot..._ es un bot que está actualmente diseñado para que el personal de su servidor pueda dar **Warns** que sería algo así como advertencias, además
