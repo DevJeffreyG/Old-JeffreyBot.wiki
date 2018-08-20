@@ -8,3 +8,6 @@
 
 ### ⚠ Revisa el estado de Discord
 Es posible que Discord tenga problemas de conectividad o latencia. Puedes verificar el estado de Discord en su [página de estado](https://status.discordapp.com).
+
+### ⚠ Revisa los anuncios y cambios recientes
+Si hay alguna novedad, revisa el canal `#▸jb-soporte` en el [servidor](https://discord.gg/ComingSoonSupport) de soporte.
