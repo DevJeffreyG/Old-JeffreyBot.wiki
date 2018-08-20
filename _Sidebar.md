@@ -5,4 +5,4 @@
 ## 🚩 [Warns](Warns)
 ## 📜 [Comandos](Comandos)
 ## ⚠ [FAQ](Faq)
-## 📥 [Servidor de soporte](Servidor-de-soporte)
+## 📥 [Servidor de soporte](https://discord.gg/ComingSoonSupport)
