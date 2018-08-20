@@ -25,4 +25,4 @@ Asegúrate de leer esta guía y el resto de la wiki antes de obtener más ayuda.
 No dude en unirse al servidor de soporte y hacer preguntas en el canal #support. Por favor, asegúrese de incluir el problema exacto que estás teniendo.
 
 ### ⚠ Abra un Issue
-Si cree que ha encontrado un error, puede abrir un problema. Por favor, no use la página de problemas para preguntas o confusiones; para aquellos, únete al servidor de soporte.
+Si cree que ha encontrado un error, puede abrir un [issue](https://github.com/JeffreyRandom/JeffreyBot/issues/new). Por favor, no use la página de problemas para preguntas o confusiones; para aquellos, únete al [servidor de soporte](https://discord.gg/ComingSoonSupport).
