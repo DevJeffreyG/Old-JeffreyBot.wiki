@@ -1,1 +1,1 @@
-[![Support](https://discordapp.com/api/guilds/447797737216278528/widget.png?style=shield)](https://discord.gg/ComingSoonSupport) ⬅ Servidor oficial de JeffreyG y soporte.
+[![Servidor oficial de JeffreyG y soporte.](https://discordapp.com/api/guilds/447797737216278528/widget.png?style=shield)](https://discord.gg/ComingSoonSupport)
