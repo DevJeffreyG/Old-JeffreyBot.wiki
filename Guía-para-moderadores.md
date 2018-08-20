@@ -27,3 +27,6 @@ El comando `j!warn` le da a un usuario una advertencia de que está haciendo alg
 | 5 | Ban |
 
 Algo que se debe saber, es que para saber cuantos warns o infracciones tiene un usuario basta con escribir: `j!infracciones <@usuario || userID>`.
+
+## 🛠 Log de moderación
+Todos los *logs* del bot se harán en el canal de nombre `▸log`, esto aún no puede ser personalizado. Para que funcione correctamente se debe crear un canal de nombre `▸log`; este puede ser público o privado.
