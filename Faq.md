@@ -16,3 +16,16 @@ Si hay alguna novedad, revisa el canal `#▸jb-soporte` en el [servidor](https:/
 ### ⚠ ¡Tempmute no funciona!
 1. Asegúrese de que el rol "Muted" exista y esté configurado correctamente para cada canal. La manera más fácil de configurarlo es usar el comando `j!setup`.
 2. Asegúrese de que no haya roles con un `✅ Enviar mensajes` anular en la configuración de su canal de texto; si un usuario tiene un rol con un `✅ Enviar mensajes` anulados en un canal, podrá hablar sin importar que tenga el rol Muted.
+
+## Obteniendo ayuda más allá
+### ⚠ Lee el resto de la Wiki
+Please make sure to read through this guide as well as the rest of the wiki before getting further support. You can find the main topics in the sidebar as well as the Homepage
+
+⚠ Join the Support Server
+Feel free to join the support server and ask questions in the #support channel. Please make sure to include the following:
+
+The exact issue you are having
+Your server's ID
+A screenshot of your server's >>settings
+⚠ Open an Issue
+If you believe you have found a bug, you can open an issue. Please do not use the issue page for questions or confusions; for those, join the support server.
