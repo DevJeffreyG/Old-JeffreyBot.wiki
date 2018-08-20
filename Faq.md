@@ -19,13 +19,10 @@ Si hay alguna novedad, revisa el canal `#▸jb-soporte` en el [servidor](https:/
 
 ## Obteniendo ayuda más allá
 ### ⚠ Lee el resto de la Wiki
-Please make sure to read through this guide as well as the rest of the wiki before getting further support. You can find the main topics in the sidebar as well as the Homepage
+Asegúrate de leer esta guía y el resto de la wiki antes de obtener más ayuda. Puede encontrar los temas principales en la barra lateral y en la página de [inicio](Home).
 
-⚠ Join the Support Server
-Feel free to join the support server and ask questions in the #support channel. Please make sure to include the following:
+### ⚠ Únase al servidor de soporte
+No dude en unirse al servidor de soporte y hacer preguntas en el canal #support. Por favor, asegúrese de incluir el problema exacto que estás teniendo.
 
-The exact issue you are having
-Your server's ID
-A screenshot of your server's >>settings
-⚠ Open an Issue
-If you believe you have found a bug, you can open an issue. Please do not use the issue page for questions or confusions; for those, join the support server.
+### ⚠ Abra un Issue
+Si cree que ha encontrado un error, puede abrir un problema. Por favor, no use la página de problemas para preguntas o confusiones; para aquellos, únete al servidor de soporte.
