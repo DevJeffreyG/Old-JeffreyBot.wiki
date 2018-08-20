@@ -7,6 +7,9 @@ Te enviará un MD con un link a esta wiki.
 ### `?pre`
 Es el único comando que no empieza por el prefijo que tengas en tu servidor. Y para eso mismo sirve, para saber cuál es el prefijo para los comandos.
 
+### `j!ping`
+Te dice la latencia que tiene el bot ahora mismo.
+
 ### `j!invite` Coming soon
 Enviará un mensaje con el link de invitación de JB **y** el servidor de soporte. Si al intentar añadir a JB a tu server no aparece en la lista, verifica que estés logeado correctamente en: "https://discordapp.com/login".
 
