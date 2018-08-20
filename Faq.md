@@ -4,7 +4,7 @@
 ### ⚠ Revisa los permisos de JB
 ¿JeffreyBot tiene los permisos necesarios para hacer lo que quiere que haga? Intenta darle a JB el permiso de Administrador y mover el rol 'Jeffrey Bot' a la parte superior (o cerca de la parte superior) de la lista de roles.
 
->![RolesTop.gif](https://cdn.discordapp.com/attachments/464810032081666048/480873253250924555/jeffreybot1.gif
+>![RolesTop.gif](https://cdn.discordapp.com/attachments/464810032081666048/480873253250924555/jeffreybot1.gif)
 
 ### ⚠ Revisa el estado de Discord
 Es posible que Discord tenga problemas de conectividad o latencia. Puedes verificar el estado de Discord en su [página de estado](https://status.discordapp.com).
