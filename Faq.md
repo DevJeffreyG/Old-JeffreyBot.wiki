@@ -1,1 +1,5 @@
-¿Algo no está funcionando? 
+¿Algo no está funcionando? ¡Espero que estos solucionen tu problema!
+
+## Problemas comunes
+### ⚠ Revisa los permisos de JB
+¿JeffreyBot tiene los permisos necesarios para hacer lo que quiere que haga? Intenta darle a JB el permiso de Administrador y mover el rol 'Jeffrey Bot' a la parte superior (o cerca de la parte superior) de la lista de roles.
