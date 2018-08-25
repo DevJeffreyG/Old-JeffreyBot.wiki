@@ -30,7 +30,7 @@ Kickea a un usuario del servidor, pero este se podrá volver a unir.
 ### `j!tempmute <@ || ID> <Tiempo> (razón>`
 Muteas temporalmente a un usuario de hablar en el chat.
 
-### `j!warn <@ || ID> (razón)`
+### `j!warn <@> <razón>`
 Se le da una infracción a un usuario.
 
 ### `j!infracciones <@ || ID>`
