@@ -10,7 +10,7 @@ Ejemplos:
 j!ban @Jeffrey#8557 Spamear
 j!kick @Jeffrey#8557 Trolear STAFF
 j!tempmute 437668432604037142 Mayúsculas
-j!warn 437668432604037142 Emojis Excesivos
+j!warn @Jeffrey#8557 Emojis Excesivos
 ```
 
 ### Eliminando mensajes
