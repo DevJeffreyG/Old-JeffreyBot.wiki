@@ -10,7 +10,7 @@
 Es posible que Discord tenga problemas de conectividad o latencia. Puedes verificar el estado de Discord en su [página de estado](https://status.discordapp.com).
 
 ### ⚠ Revisa los anuncios y cambios recientes
-Si hay alguna novedad, revisa el canal `#▸jb-soporte` en el [servidor](https://discord.gg/ComingSoonSupport) de soporte.
+Si hay alguna novedad, revisa el canal `#jb-soporte` en el [servidor](https://discord.gg/ComingSoonSupport) de soporte.
 
 ## Problemas específicos
 ### ⚠ ¡Tempmute no funciona!
@@ -22,7 +22,7 @@ Si hay alguna novedad, revisa el canal `#▸jb-soporte` en el [servidor](https:/
 Asegúrate de leer esta guía y el resto de la wiki antes de obtener más ayuda. Puede encontrar los temas principales en la barra lateral y en la página de [inicio](Home).
 
 ### ⚠ Únase al servidor de soporte
-No dude en unirse al servidor de soporte y hacer preguntas en el canal #support. Por favor, asegúrese de incluir el problema exacto que estás teniendo.
+No dude en unirse al servidor de soporte y hacer preguntas en el canal `#jb-soporte`. Por favor, asegúrese de incluir el problema exacto que estás teniendo.
 
 ### ⚠ Abra un Issue
 Si cree que ha encontrado un error, puede abrir un [issue](https://github.com/JeffreyRandom/JeffreyBot/issues/new). Por favor, no use la página de problemas para preguntas o confusiones; para aquellos, únete al [servidor de soporte](https://discord.gg/ComingSoonSupport).
