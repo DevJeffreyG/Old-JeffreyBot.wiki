@@ -4,9 +4,6 @@ Todos los comandos que tiene JB.
 ### `j!ayuda`
 Te enviará un MD con un link a esta wiki.
 
-### `?pre`
-Es el único comando que no empieza por el prefijo que tengas en tu servidor. Y para eso mismo sirve, para saber cuál es el prefijo para los comandos.
-
 ### `j!ping`
 Te dice la latencia que tiene el bot ahora mismo.
 
@@ -20,34 +17,8 @@ Te dice la información del servidor donde se ejecute el comando.
 Te dice la información del bot, como su versión, novedades, etc.
 
 ## 📜 Comandos de moderación
-Para usar estos comandos **debes** tener el permiso para hacer cada uno de ellos. *<obligatorio> (opcional)*
-### `j!ban <@ || ID> (razón)`
-Banea a un usuario del server.
-
-### `j!kick <@ || ID> (razón)`
-Kickea a un usuario del servidor, pero este se podrá volver a unir.
-
-### `j!tempmute <@ || ID> <Tiempo> (razón>`
-Muteas temporalmente a un usuario de hablar en el chat.
-
-### `j!warn <@> <razón>`
-Se le da una infracción a un usuario.
-
-### `j!infracciones <@ || ID>`
-Puedes ver las infracciones que tiene un usuario.
-
-### `j!perdon <@ || ID> <# de warns a quitar>`
-Comando aún no implementado. Le quitas X warns a un usuario.
-
-### `j!clear <# de mensajes a borrar>`
-Eliminas hasta 100 mensajes en un canal de texto.
-
 ### `j!report <@ || ID> <razón>`
-Reportas a un usuario, este comando no necesita permisos.
-
-## 📜 Comandos de configuración
-### `j!prefix <nuevo prefijo>`
-Cambia el prefijo que se usará para los comandos.
+Reportas a un usuario, este comando no necesita permisos. **Sólo en el server de Jeffrey**.
 
 ## 📜 Comandos de sistema de niveles y economía
 ### `j!nivel`
