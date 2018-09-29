@@ -13,9 +13,8 @@ Es posible que Discord tenga problemas de conectividad o latencia. Puedes verifi
 Si hay alguna novedad, revisa el canal `#jb-soporte` en el [servidor](https://discord.gg/ComingSoonSupport) de soporte.
 
 ## Problemas específicos
-### ⚠ ¡Tempmute no funciona!
-1. Asegúrese de que el rol "Muted" exista y esté configurado correctamente para cada canal. La manera más fácil de configurarlo es usar el comando `j!setup`.
-2. Asegúrese de que no haya roles con un `✅ Enviar mensajes` anular en la configuración de su canal de texto; si un usuario tiene un rol con un `✅ Enviar mensajes` anulados en un canal, podrá hablar sin importar que tenga el rol Muted.
+### ⚠ ¡Un comando no funciona!
+Seguramente esto se debe a que la mayoría de los comandos son exclusivos para el **server de Jeffrey**, tal vez esto cambie en un futuro.
 
 ## Obteniendo ayuda más allá
 ### ⚠ Lee el resto de la Wiki
