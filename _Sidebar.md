@@ -4,4 +4,4 @@
 ## 🚩 [Warns](Warns)
 ## 📜 [Comandos](Comandos)
 ## ⚠ [FAQ](Faq)
-## 📥 [Servidor de soporte](http://invite.jeffreybot.rf.gd/)
+## 📥 [Servidor de soporte](comingsoon)
