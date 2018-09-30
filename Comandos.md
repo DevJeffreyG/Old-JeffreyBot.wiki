@@ -1,5 +1,7 @@
 Todos los comandos que tiene JB.
 
+*^ = Para uso exclusivo en el server de Jeffrey.*
+
 ## 📜 Comandos básicos
 ### `j!ayuda`
 Te enviará un MD con un link a esta wiki.
@@ -17,17 +19,17 @@ Te dice la información del servidor donde se ejecute el comando.
 Te dice la información del bot, como su versión, novedades, etc.
 
 ## 📜 Comandos de moderación
-### `j!report <@ || ID> <razón>`
-Reportas a un usuario, este comando no necesita permisos. **Sólo en el server de Jeffrey**.
+### `j!report <@ || ID> <razón>`^
+Reportas a un usuario, este comando no necesita permisos.
 
 ## 📜 Comandos de sistema de niveles y economía
 ### `j!nivel`
 Te dice **tu** nivel de acuerdo a que tanto hablas en el chat.
 
-### `j!pesos`
+### `j!pesos`^
 Te dice cuantos JeffreyPesos tienes en **tu** billetera.
 
-### `j!pagar <@ || ID> <$>`
+### `j!pagar <@ || ID> <$>`^
 Le das de tu dinero, dinero a alguien más.
 
 ## 📜 Miscelánea
