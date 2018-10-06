@@ -4,12 +4,22 @@ JeffreyBot; me voy a referir a el como "**JB**" _no piensen que me refiero a Jus
 ## ℹ Características
 * Sistema de niveles y experiencia. [SÓLO EL SERVER DE JEFFREY]
   * Niveles y experiencia al hablar en el chat.
-  * JeffreyPesos al hablar en el chat también.
+  * Jeffros al hablar en el chat también.
 
 * Autorespuestas
 
+* Moderación
+  * Warns.
+  * Ban.
+  * Kick.
+  * TempMute.
+
+* Configuración
+  * Canal de logs personalizado.
+  * Autorespuestas Sí o No.
+
 ## ℹ Historia de JB
-JB comenzó como un bot de prueba y de diversión con autorespuestas y reacciones a mensajes. Ahora se está acercando una actualización que revolucionará al bot, con exp y dinero. Se conservará la esencia de las autorespuestas.
+JB comenzó como un bot de prueba y de diversión con autorespuestas y reacciones a mensajes. Ahora se está acercando una actualización que revolucionará al bot, con exp, dinero y moderación. Se conservará la esencia de las autorespuestas.
 
 ## ℹ Acerca del desarrollador
 Creo que ese soy yo, Jeffrey#8557 (437668432604037142), lo único que he hecho en Discord ha sido crear este bot, soy un niño que me apasiona la programación, he hecho juegos que no están *aún* disponibles a público que he hecho en el bloc de notas. Y no tengo mucho más que decir, este bot ha sido uno de mis mayores logros.
